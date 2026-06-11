@@ -4,7 +4,7 @@
 
 The 5inch e-Paper is a 960 × 552 resolution black-and-white electronic paper display with an SPI interface. It features low power consumption, a wide viewing angle, and the ability to retain the last displayed image without power. The module version is compatible with Raspberry Pi and Jetson boards through the 40PIN GPIO header, while the reserved SPI interface supports Raspberry Pi, Arduino, STM32, ESP32, and other controller boards.
 
-- [Purchase Link](https://www.waveshare.com/5inch-e-paper.htm)
+- [Purchase Link](https://www.waveshare.com/5inch-e-paper-hat.htm)
 - [Documentation](https://docs.waveshare.com/5inch_e-Paper)
 
 ![Waveshare 5inch e-Paper](assets/5inch-e-Paper-1.webp)
